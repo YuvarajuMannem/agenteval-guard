@@ -2,6 +2,8 @@
 
 **AgentEval Guard** is a self-correcting **Agentic RAG** platform with **input/output safety guardrails**, **document relevance grading**, **query rewriting**, **hallucination/groundedness checking**, and an automated **evaluation benchmark suite** (`eval/`).
 
+**Live Demo:** https://agenteval-guard.vercel.app
+
 ---
 
 ## Why I Built This (Interview Architecture)
